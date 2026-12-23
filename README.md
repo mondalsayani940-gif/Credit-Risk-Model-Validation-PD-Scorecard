@@ -1,0 +1,28 @@
+
+# Credit Risk Model Validation – PD Scorecard
+
+## Project Overview
+A hands-on credit risk modelling and validation project using the UCI Default of Credit Card Clients dataset (30,000 observations).
+
+The project focuses on developing a Probability of Default (PD) model using Logistic Regression and evaluating its reliability through independent replication, challenger models and statistical validation.
+
+## Project Objectives
+- Data quality assessment using Python and SQL
+- Logistic Regression-based PD modelling
+- Conceptual soundness and assumption testing
+- Multicollinearity and outlier diagnostics
+- Independent model replication using R
+- Random Forest and Gradient Boosting challenger models
+- AUC, Gini, KS and PSI evaluation
+- Sensitivity analysis and back-testing
+
+## Tools & Technologies
+Python | SQL | SQLite | R | Jupyter Notebook | Scikit-learn | Statsmodels | Pandas | NumPy
+
+## Project Status
+In Progress
+
+## Dataset
+UCI Default of Credit Card Clients
+
+https://archive.ics.uci.edu/dataset/350/default+of+credit+card+clients
