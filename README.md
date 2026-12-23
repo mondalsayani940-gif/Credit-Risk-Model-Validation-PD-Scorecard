@@ -50,3 +50,11 @@ model development.
 - MARRIAGE contains codes 0–3; category 0 requires further investigation.
 - No unexpected categorical codes were detected.
 - No categories were removed or modified during this stage.
+- ### Numerical Outlier Analysis
+
+- Applied the Interquartile Range (IQR) method to 14 numerical variables.
+- Identified potential outliers in credit limits, age, billing amounts and payment amounts.
+- Outlier percentages ranged from 0.56% to 9.98%.
+- Billing and payment variables showed comparatively higher outlier proportions.
+- No observations were removed or modified based solely on IQR results.
+- Further investigation and visualisation are required before deciding on outlier treatment.
