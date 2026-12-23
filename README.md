@@ -26,3 +26,18 @@ In Progress
 UCI Default of Credit Card Clients
 
 https://archive.ics.uci.edu/dataset/350/default+of+credit+card+clients
+
+
+## Initial Data Quality Assessment
+
+- Dataset contains 30,000 customer records and 25 variables.
+- No missing values detected.
+- No duplicate observations detected.
+- No duplicate customer IDs detected.
+- Default rate: 22.12%.
+- Non-default rate: 77.88%.
+
+The target variable exhibits moderate class imbalance.
+Further categorical validation, outlier investigation
+and multicollinearity diagnostics are required before
+model development.
