@@ -41,3 +41,12 @@ The target variable exhibits moderate class imbalance.
 Further categorical validation, outlier investigation
 and multicollinearity diagnostics are required before
 model development.
+
+### Categorical Data Validation
+
+- Audited 9 categorical variables: SEX, EDUCATION, MARRIAGE and PAY_0 to PAY_6.
+- All observed category codes fall within the expected code ranges.
+- EDUCATION contains codes 0–6; unusual categories require further investigation.
+- MARRIAGE contains codes 0–3; category 0 requires further investigation.
+- No unexpected categorical codes were detected.
+- No categories were removed or modified during this stage.
